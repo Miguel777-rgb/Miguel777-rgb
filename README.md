@@ -1,6 +1,6 @@
 <div align="center">
 
-  # <img src="https://api.iconify.design/lucide:code-2.svg?color=%2358a6ff" width="30" height="30" /> Miguel Angel Flores León
+  # <img src="https://api.iconify.design/lucide:code-2.svg?color=%2358a6ff" width="30" height="30" /> Miguel Angel Flores Leon
   ### **Software Engineering Student | Full Stack & Web Security**
   
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-angel-flores-leon-506767391/)
